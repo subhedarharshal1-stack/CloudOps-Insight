@@ -1,3 +1,9 @@
+# AWS CLI installation
+/aws/
+
+# Local backup
+app_backup.py
+
 # Python virtual environment
 venv/
 
